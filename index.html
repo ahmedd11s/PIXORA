@@ -242,7 +242,7 @@
           </label>
           <label>Tell us about your project<textarea id="projectMessage" rows="4" placeholder="A little about your idea..." required></textarea></label>
           <button type="submit" class="btn btn-gold submit-btn">Send project inquiry <span>↗</span></button>
-          <p class="form-note" id="formNote">Your email app will open with your project details. No information is stored on this website.</p>
+          <p class="form-note" id="formNote">WhatsApp will open with your project details. No information is stored on this website.</p>
         </form>
       </div>
     </section>
@@ -266,5 +266,15 @@
 
   <script src="script.js"></script>
 <a id="wa-btn" href="https://wa.me/201141211276?text=Hi%20PIXORA%2C%20I%20have%20a%20project" target="_blank" rel="noopener" style="position:fixed;right:18px;bottom:18px;z-index:9999;display:flex;align-items:center;gap:10px;background:rgba(15,15,15,.9);color:#fff;border:1px solid rgba(255,255,255,.18);padding:12px 18px;border-radius:50px;font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.4);backdrop-filter:blur(8px);"><span style="width:8px;height:8px;border-radius:50%;background:#25D366;box-shadow:0 0 8px #25D366;"></span>WhatsApp ↗</a>
+<script id="wa-form">
+document.addEventListener("submit", function (e) {
+  if (e.target.id !== "contactForm") return;
+  e.preventDefault();
+  e.stopPropagation();
+  const v = id => document.getElementById(id).value;
+  const msg = "New project inquiry\nName: " + v("clientName") + "\nEmail: " + v("clientEmail") + "\nService: " + v("projectType") + "\nDetails: " + v("projectMessage");
+  location.href = "https://wa.me/201141211276?text=" + encodeURIComponent(msg);
+}, true);
+</script>
 </body>
 </html>
