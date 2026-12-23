@@ -195,3 +195,26 @@ button,input,textarea,select { font:inherit; }
   *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; transition-duration:.01ms !important; }
   .reveal { opacity:1; transform:none; }
 }
+
+/* PIXORA POLISH */
+.hero-description,.intro-bottom p,.section-heading > p,.cta-inner > p { font-size:16px; }
+.service-card p,.process-item p { font-size:14px; }
+.btn,.text-link,.nav-link { font-size:14px; }
+.eyebrow,.section-label { font-size:12px; }
+.hero-note,.work-info p,.form-note,.portfolio-note,.footer-bottom,.back-top,.contact-form label { font-size:12px; }
+.work-info h3 { font-size:16px; }
+.contact-form input,.contact-form textarea,.contact-form select { font-size:16px; border-radius:12px; }
+.btn,.nav-contact { border-radius:50px; }
+.services-grid { border:0; gap:16px; }
+.service-card { border:1px solid var(--line); border-radius:18px; background:linear-gradient(160deg,#151515,#0d0d0d); }
+.service-card:hover { border-color:var(--gold); transform:translateY(-4px); }
+.service-arrow { opacity:1; }
+.work-art { border-radius:18px; }
+.hero h1 span { background:linear-gradient(100deg,#f3dca4,#b8924a); -webkit-background-clip:text; background-clip:text; color:transparent; }
+@media(max-width:680px) {
+  .hero-content { text-align:center; }
+  .eyebrow,.hero-actions { justify-content:center; }
+  .hero-description { margin-inline:auto; }
+  .hero-actions .btn { width:100%; }
+  .footer { padding-bottom:90px; }
+}
