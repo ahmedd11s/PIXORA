@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 150">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0d49a"/>
+      <stop offset=".5" stop-color="#d6b56d"/>
+      <stop offset="1" stop-color="#9e7735"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#gold)" stroke-width="8" stroke-linejoin="miter">
+    <path d="M25 104 V24 H118 Q150 24 150 52 Q150 79 118 79 H25"/>
+    <path d="M87 104 L164 24 L210 104"/>
+    <path d="M119 104 L164 65 L194 104"/>
+  </g>
+  <text x="235" y="82" font-family="Arial,sans-serif" font-size="53" font-weight="600" letter-spacing="9" fill="#f6f4ef">PIXORA</text>
+  <text x="239" y="111" font-family="Arial,sans-serif" font-size="12" letter-spacing="4" fill="#d6b56d">CREATIVE DESIGN AGENCY</text>
+</svg>
